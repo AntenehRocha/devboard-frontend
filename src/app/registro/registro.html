@@ -1,0 +1,35 @@
+<div class="container">
+
+  <form (ngSubmit)="registrarUsuario()">
+
+    <h1>Registrarse</h1>
+
+    <label>Nombre</label>
+    <input type="text"
+           name="name"
+           [(ngModel)]="name"
+           placeholder="Tu nombre"
+           required>
+
+    <label>Correo electrónico</label>
+    <input type="email"
+           name="email"
+           [(ngModel)]="email"
+           placeholder="Tu correo"
+           required>
+
+    <label>Contraseña</label>
+    <input type="password"
+           name="password"
+           [(ngModel)]="password"
+           placeholder="Tu contraseña"
+           minlength="8"
+           required>
+
+    <button type="submit">Crear cuenta</button>
+
+    <p>¿Ya tienes cuenta? <a href="/login">Inicia sesión</a></p>
+
+  </form>
+
+</div>

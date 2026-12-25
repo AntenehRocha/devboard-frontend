@@ -1,0 +1,40 @@
+<header>
+  <h2>Dashboard</h2>
+
+  <button (click)="cerrarSesion()">
+    Cerrar sesión
+  </button>
+</header>
+
+<main class="container">
+
+  <section class="bienvenida">
+    <h1>Bienvenido, {{ nombre() }}</h1>
+    <p>{{ email() }}</p>
+  </section>
+
+  <section class="perfil">
+    <div class="avatar">
+      {{ nombre().charAt(0).toUpperCase() }}
+    </div>
+
+    <div>
+      <h3>{{ nombre() }}</h3>
+      <p>{{ email() }}</p>
+      <span class="estado">Sesión activa</span>
+    </div>
+  </section>
+
+  <section class="proyectos">
+    <h2>Mis proyectos</h2>
+
+    <div class="empty">
+      <h3>Todavía no hay proyectos</h3>
+
+      <p>
+        Próximamente conectaremos esta sección con FastAPI.
+      </p>
+    </div>
+  </section>
+
+</main>
