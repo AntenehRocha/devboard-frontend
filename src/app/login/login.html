@@ -19,6 +19,12 @@
            minlength="8"
            required>
 
+    <div class="forgot-password">
+      <a routerLink="/recuperar-password">
+        ¿Has olvidado tu contraseña?
+      </a>
+    </div>
+
     <button type="submit">Iniciar sesión</button>
 
     <div class="separator">
@@ -33,6 +39,18 @@
         alt=""
       />
       Continuar con Google
+    </button>
+
+    <button
+      type="button"
+      class="github-btn"
+      (click)="loginGithub()"
+    >
+      <img
+        src="https://cdn.simpleicons.org/github/ffffff"
+        alt=""
+      >
+      Continuar con GitHub
     </button>
 
     <p>¿No tienes cuenta? <a href="/registro">Registrarse</a></p>

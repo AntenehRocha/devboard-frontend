@@ -1,10 +1,10 @@
 import { Component, inject } from '@angular/core';
 import {authClient} from '../auth-client';
 import {FormsModule} from '@angular/forms';
-import {Router} from '@angular/router';
+import {Router, RouterLink} from '@angular/router';
 
 @Component({
-  imports: [FormsModule],
+  imports: [FormsModule, RouterLink],
   selector: 'app-login',
   styleUrl: './login.css',
   templateUrl: './login.html',
@@ -35,6 +35,18 @@ export class Login {
       provider: "google",
       callbackURL: "http://localhost:4200/dashboard"
 
+    })
+
+    if (error) {
+      alert(error.message);
+      return;
+    }
+  }
+
+  async loginGithub() {
+    const {data, error} = await authClient.signIn.social({
+      provider: "github",
+      callbackURL: "http://localhost:4200/dashboard"
     })
 
     if (error) {
