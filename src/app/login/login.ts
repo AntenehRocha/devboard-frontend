@@ -29,4 +29,17 @@ export class Login {
       this.router.navigate(['/dashboard']);
     }
   }
+
+  async loginGoogle() {
+    const {data, error} = await authClient.signIn.social({
+      provider: "google",
+      callbackURL: "http://localhost:4200/dashboard"
+
+    })
+
+    if (error) {
+      alert(error.message);
+      return;
+    }
+  }
 }

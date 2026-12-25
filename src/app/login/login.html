@@ -2,7 +2,7 @@
 
   <form (ngSubmit)="loginUsuario()">
 
-    <h1>Inicio de sesion</h1>
+    <h1>Inicio de sesión</h1>
 
     <label>Correo electrónico</label>
     <input type="email"
@@ -19,7 +19,21 @@
            minlength="8"
            required>
 
-    <button type="submit">Crear cuenta</button>
+    <button type="submit">Iniciar sesión</button>
+
+    <div class="separator">
+      <span>o</span>
+    </div>
+
+    <button type="button"
+            class="google-btn"
+            (click)="loginGoogle()">
+      <img
+        src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+        alt=""
+      />
+      Continuar con Google
+    </button>
 
     <p>¿No tienes cuenta? <a href="/registro">Registrarse</a></p>
 

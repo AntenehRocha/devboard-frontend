@@ -18,12 +18,15 @@ export class Registro {
     const {data, error} = await authClient.signUp.email({
       name: this.name,
       email: this.email,
-      password: this.password
+      password: this.password,
+      callbackURL: "http://localhost:4200/login"
     });
 
     if (error) {
       alert(error.message);
       return;
     }
+
+    alert('Registro completado. Revisa tu correo electrónico para verificar tu cuenta.');
   }
 }
