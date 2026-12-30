@@ -33,7 +33,7 @@ export class Login {
   async loginGoogle() {
     const {data, error} = await authClient.signIn.social({
       provider: "google",
-      callbackURL: "http://localhost:4200/dashboard"
+      callbackURL: "https://devboard.antenehrocha.xyz/dashboard"
 
     })
 
@@ -46,7 +46,7 @@ export class Login {
   async loginGithub() {
     const {data, error} = await authClient.signIn.social({
       provider: "github",
-      callbackURL: "http://localhost:4200/dashboard"
+      callbackURL: "https://devboard.antenehrocha.xyz/dashboard"
     })
 
     if (error) {

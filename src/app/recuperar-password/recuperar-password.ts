@@ -16,7 +16,7 @@ export class RecuperarPassword {
   async recuperarPassword() {
     const {data, error} = await authClient.requestPasswordReset({
       email: this.email,
-      redirectTo: 'http://localhost:4200/nueva-password',
+      redirectTo: 'https://devboard.antenehrocha.xyz/nueva-password',
     });
 
     if(error) {

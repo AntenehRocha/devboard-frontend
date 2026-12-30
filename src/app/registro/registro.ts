@@ -19,7 +19,7 @@ export class Registro {
       name: this.name,
       email: this.email,
       password: this.password,
-      callbackURL: "http://localhost:4200/login"
+      callbackURL: "https://devboard.antenehrocha.xyz/login"
     });
 
     if (error) {
